@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:37:45.694Z",
+  "generated_at": "2026-12-07T12:43:28.137Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -309,9 +309,9 @@
       "url": "https://www.deep-ml.com/problems/41",
       "path": "problems/0041-simple-convolutional-2d-layer",
       "first_solved_at": "2026-12-07T12:37:43.380Z",
-      "last_pushed_at": "2026-12-07T12:37:43.380Z",
+      "last_pushed_at": "2026-12-07T12:43:26.798Z",
       "language": "python",
-      "lines": 28
+      "lines": 24
     }
   }
 }

@@ -1,27 +1,23 @@
 import numpy as np
+from numpy.lib.stride_tricks import sliding_window_view
 
 def simple_conv2d(input_matrix: np.ndarray, kernel: np.ndarray, padding: int, stride: int):
-    input_height, input_width = input_matrix.shape
-    kernel_height, kernel_width = kernel.shape
+    # Bước 1: Thêm padding
+    if padding > 0:
+        padded_input = np.pad(input_matrix, pad_width=padding, mode='constant', constant_values=0)
+    else:
+        padded_input = input_matrix
 
-    output_height = int((input_height + 2 * padding - kernel_height) / stride + 1)
-    output_width = int((input_width + 2 * padding - kernel_width) / stride + 1)
+    # Bước 2: Tạo toàn bộ các cửa sổ trượt (không tốn thêm RAM)
+    # Shape trả về: (H_windows, W_windows, kernel_height, kernel_width)
+    windows = sliding_window_view(padded_input, kernel.shape)
 
-    output_matrix = np.empty((output_height, output_width))
+    # Bước 3: Lấy mẫu theo bước nhảy (stride)
+    # Shape trả về: (output_height, output_width, kernel_height, kernel_width)
+    strided_windows = windows[::stride, ::stride]
 
-    for i in range(-padding, input_height + padding - kernel_height + 1, stride):
-        for j in range(-padding, input_width + padding - kernel_width + 1, stride):
-            total = 0.0
-            for h in range(kernel_height):
-                for w in range(kernel_width):
-                    x = i + h
-                    y = j + w
+    # Bước 4: Nhân tích chập toàn bộ cùng lúc bằng einsum
+    # 'ijkl,kl->ij': nhân 2 chiều cuối (kl) của windows với kernel (kl), sau đó cộng tổng lại
+    output_matrix = np.einsum('ijkl,kl->ij', strided_windows, kernel)
 
-                    if x >= 0 and x < input_height and y >= 0 and y < input_width:
-                        total += input_matrix[x][y] * kernel[h][w]
-            output_x = (i + padding) // stride
-            output_y = (j + padding) // stride
-
-            output_matrix[output_x][output_y] = total
-    
     return output_matrix
