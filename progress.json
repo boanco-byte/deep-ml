@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:18:32.908Z",
+  "generated_at": "2026-12-08T05:55:52.021Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -336,6 +336,19 @@
       "path": "problems/0045-linear-kernel-function",
       "first_solved_at": "2026-12-07T15:18:31.148Z",
       "last_pushed_at": "2026-12-07T15:18:31.148Z",
+      "language": "python",
+      "lines": 5
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-08T05:55:50.552Z",
+      "last_pushed_at": "2026-12-08T05:55:50.552Z",
       "language": "python",
       "lines": 5
     }
