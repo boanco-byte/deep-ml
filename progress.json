@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:14:16.483Z",
+  "generated_at": "2026-12-09T20:09:38.732Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -551,6 +551,19 @@
       "path": "math/0042-margins-and-soft-margin-svms",
       "first_solved_at": "2026-12-09T19:14:15.710Z",
       "last_pushed_at": "2026-12-09T19:14:15.710Z"
+    },
+    "problem:280": {
+      "kind": "problem",
+      "id": "280",
+      "title": "Implement RBF (Gaussian) Kernel Function",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/280",
+      "path": "problems/0280-implement-rbf-gaussian-kernel-function",
+      "first_solved_at": "2026-12-09T20:09:37.401Z",
+      "last_pushed_at": "2026-12-09T20:09:37.401Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
