@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:51:43.130Z",
+  "generated_at": "2026-12-09T07:54:01.767Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -429,6 +429,19 @@
       "last_pushed_at": "2026-12-09T06:51:42.379Z",
       "language": "python",
       "lines": 39
+    },
+    "problem:2474": {
+      "kind": "problem",
+      "id": "2474",
+      "title": "The Training Step: Average over the Batch, Clip at 5, Halve the Rate",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/2474",
+      "path": "problems/2474-the-training-step-average-over-the-batch-clip-at-5-halve-the-rate",
+      "first_solved_at": "2026-12-09T07:54:00.857Z",
+      "last_pushed_at": "2026-12-09T07:54:00.857Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }

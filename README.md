@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**33** solved · 32 problems · 0 labs · 0 math · 1 intuition
+**34** solved · 33 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -44,6 +44,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-12-07 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-12-05 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-12-04 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
+| [The Training Step: Average over the Batch, Clip at 5, Halve the Rate](https://www.deep-ml.com/problems/2474) | medium | 2026-12-09 | [solution](problems/2474-the-training-step-average-over-the-batch-clip-at-5-halve-the-rate) |
 
 ## Intuition
 
