@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:04:56.726Z",
+  "generated_at": "2026-12-10T09:25:07.395Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -577,6 +577,19 @@
       "last_pushed_at": "2026-12-10T07:04:55.057Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:21": {
+      "kind": "problem",
+      "id": "21",
+      "title": "Pegasos Kernel SVM Implementation",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/21",
+      "path": "problems/0021-pegasos-kernel-svm-implementation",
+      "first_solved_at": "2026-12-10T09:25:04.933Z",
+      "last_pushed_at": "2026-12-10T09:25:04.933Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
