@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:55:40.330Z",
+  "generated_at": "2026-12-10T14:59:51.416Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -640,6 +640,19 @@
       "last_pushed_at": "2026-12-10T14:55:37.590Z",
       "language": "python",
       "lines": 4
+    },
+    "intuition:every-user-every-movie": {
+      "kind": "intuition",
+      "id": "every-user-every-movie",
+      "title": "Every user, every movie",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/every-user-every-movie",
+      "path": "intuition/every-user-every-movie-every-user-every-movie",
+      "first_solved_at": "2026-12-10T14:59:47.824Z",
+      "last_pushed_at": "2026-12-10T14:59:47.824Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
