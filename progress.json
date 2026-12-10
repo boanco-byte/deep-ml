@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:05:03.282Z",
+  "generated_at": "2026-12-10T15:13:14.962Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -675,6 +675,19 @@
       "path": "math/0002-multivariate-calculus",
       "first_solved_at": "2026-12-10T15:05:00.041Z",
       "last_pushed_at": "2026-12-10T15:05:00.041Z"
+    },
+    "intuition:line-of-best-fit": {
+      "kind": "intuition",
+      "id": "line-of-best-fit",
+      "title": "Through the cloud",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/line-of-best-fit",
+      "path": "intuition/line-of-best-fit-through-the-cloud",
+      "first_solved_at": "2026-12-10T15:13:09.571Z",
+      "last_pushed_at": "2026-12-10T15:13:09.571Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
