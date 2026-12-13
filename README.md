@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**68** solved · 40 problems · 0 labs · 12 math · 16 intuition
+**69** solved · 40 problems · 0 labs · 13 math · 16 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -59,6 +59,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-10 | [solution](math/0001-derivatives-and-gradients) |
 | [Exponential Smoothing as a Weighted Average: Weights, Memory and the Effective Window](https://www.deep-ml.com/math-problems/656) | easy | 2026-12-13 | [solution](math/0656-exponential-smoothing-as-a-weighted-average-weights-memory-and-the-effective-window) |
+| [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-13 | [solution](math/0005-gradient-descent-updates) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-12-10 | [solution](math/0009-matrix-basics) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-09 | [solution](math/0007-vector-operations) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-10 | [solution](math/0011-determinants-and-trace) |
