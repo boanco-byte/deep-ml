@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:12:29.425Z",
+  "generated_at": "2026-12-13T16:24:12.974Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -934,6 +934,19 @@
       "last_pushed_at": "2026-12-13T16:12:28.153Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:49": {
+      "kind": "problem",
+      "id": "49",
+      "title": "Implement Adam Optimization Algorithm",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/49",
+      "path": "problems/0049-implement-adam-optimization-algorithm",
+      "first_solved_at": "2026-12-13T16:24:11.421Z",
+      "last_pushed_at": "2026-12-13T16:24:11.421Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
