@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:28:04.003Z",
+  "generated_at": "2026-12-13T14:41:06.525Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -847,6 +847,19 @@
       "path": "math/0656-exponential-smoothing-as-a-weighted-average-weights-memory-and-the-effective-window",
       "first_solved_at": "2026-12-13T14:28:02.011Z",
       "last_pushed_at": "2026-12-13T14:28:02.011Z"
+    },
+    "intuition:ball-keeps-rolling": {
+      "kind": "intuition",
+      "id": "ball-keeps-rolling",
+      "title": "The ball keeps rolling",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/ball-keeps-rolling",
+      "path": "intuition/ball-keeps-rolling-the-ball-keeps-rolling",
+      "first_solved_at": "2026-12-13T14:41:03.822Z",
+      "last_pushed_at": "2026-12-13T14:41:03.822Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
