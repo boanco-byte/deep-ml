@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:36:35.315Z",
+  "generated_at": "2026-12-14T04:40:22.281Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1008,6 +1008,19 @@
       "path": "math/0962-logarithm-basics-for-ml-exponents-rules-and-log-probabilities",
       "first_solved_at": "2026-12-14T04:36:33.910Z",
       "last_pushed_at": "2026-12-14T04:36:33.910Z"
+    },
+    "intuition:fair-price": {
+      "kind": "intuition",
+      "id": "fair-price",
+      "title": "Is the bet worth it?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/fair-price",
+      "path": "intuition/fair-price-is-the-bet-worth-it",
+      "first_solved_at": "2026-12-14T04:40:21.156Z",
+      "last_pushed_at": "2026-12-14T04:40:21.156Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
