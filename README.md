@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**77** solved · 45 problems · 0 labs · 14 math · 18 intuition
+**78** solved · 45 problems · 0 labs · 14 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -98,6 +98,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-13 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-09 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-10 | [solution](intuition/line-of-best-fit-through-the-cloud) |
+| [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-14 | [solution](intuition/too-small-to-store-too-small-to-store) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-12 | [solution](intuition/walk-downhill-walk-downhill) |
 
 ---
