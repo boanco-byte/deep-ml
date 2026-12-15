@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**83** solved · 45 problems · 0 labs · 16 math · 22 intuition
+**84** solved · 45 problems · 0 labs · 17 math · 22 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -71,6 +71,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-09 | [solution](math/0007-vector-operations) |
 | [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-12-13 | [solution](math/0132-adam-bias-correction) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-10 | [solution](math/0011-determinants-and-trace) |
+| [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-15 | [solution](math/0024-information-theory-entropy) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-10 | [solution](math/0012-inverse-and-rank) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-10 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Margins and Soft-Margin SVMs](https://www.deep-ml.com/math-problems/42) | medium | 2026-12-09 | [solution](math/0042-margins-and-soft-margin-svms) |
