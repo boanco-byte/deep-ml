@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:58:38.613Z",
+  "generated_at": "2026-12-15T03:53:40.696Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1071,6 +1071,17 @@
       "last_pushed_at": "2026-12-15T02:58:36.604Z",
       "language": "python",
       "lines": 15
+    },
+    "math:112": {
+      "kind": "math",
+      "id": "112",
+      "title": "Regression Trees and Recursive Binary Splitting",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/112",
+      "path": "math/0112-regression-trees-and-recursive-binary-splitting",
+      "first_solved_at": "2026-12-15T03:53:39.552Z",
+      "last_pushed_at": "2026-12-15T03:53:39.552Z"
     }
   }
 }
