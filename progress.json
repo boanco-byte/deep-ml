@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:25:02.963Z",
+  "generated_at": "2026-12-15T02:58:38.613Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1058,6 +1058,19 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-12-15T02:25:01.755Z",
       "last_pushed_at": "2026-12-15T02:25:01.755Z"
+    },
+    "intuition:wrong-world": {
+      "kind": "intuition",
+      "id": "wrong-world",
+      "title": "Planning for the wrong world",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/wrong-world",
+      "path": "intuition/wrong-world-planning-for-the-wrong-world",
+      "first_solved_at": "2026-12-15T02:58:36.604Z",
+      "last_pushed_at": "2026-12-15T02:58:36.604Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
