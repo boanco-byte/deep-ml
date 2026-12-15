@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:04:21.136Z",
+  "generated_at": "2026-12-15T04:13:00.927Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1095,6 +1095,17 @@
       "last_pushed_at": "2026-12-15T04:04:20.194Z",
       "language": "python",
       "lines": 25
+    },
+    "math:113": {
+      "kind": "math",
+      "id": "113",
+      "title": "Classification Trees: Gini, Entropy and Information Gain",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/113",
+      "path": "math/0113-classification-trees-gini-entropy-and-information-gain",
+      "first_solved_at": "2026-12-15T04:12:59.771Z",
+      "last_pushed_at": "2026-12-15T04:12:59.771Z"
     }
   }
 }
