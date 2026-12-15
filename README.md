@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**89** solved · 47 problems · 0 labs · 19 math · 23 intuition
+**90** solved · 48 problems · 0 labs · 19 math · 23 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,6 +58,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-12-05 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-12-04 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [The Training Step: Average over the Batch, Clip at 5, Halve the Rate](https://www.deep-ml.com/problems/2474) | medium | 2026-12-09 | [solution](problems/2474-the-training-step-average-over-the-batch-clip-at-5-halve-the-rate) |
+| [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-12-15 | [solution](problems/0020-decision-tree-learning) |
 | [Pegasos Kernel SVM Implementation](https://www.deep-ml.com/problems/21) | hard | 2026-12-10 | [solution](problems/0021-pegasos-kernel-svm-implementation) |
 
 ## Math
