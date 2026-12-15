@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**82** solved · 45 problems · 0 labs · 16 math · 21 intuition
+**83** solved · 45 problems · 0 labs · 16 math · 22 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -85,6 +85,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-09 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-12 | [solution](intuition/running-average-average-on-the-go) |
+| [Best question to ask](https://www.deep-ml.com/intuition/best-question) | easy | 2026-12-15 | [solution](intuition/best-question-best-question-to-ask) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-14 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-10 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-08 | [solution](intuition/fair-share-fair-share) |
