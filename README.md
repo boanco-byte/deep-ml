@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**96** solved · 49 problems · 0 labs · 20 math · 27 intuition
+**97** solved · 49 problems · 0 labs · 21 math · 27 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-14 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-09 | [solution](math/0007-vector-operations) |
 | [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-12-13 | [solution](math/0132-adam-bias-correction) |
+| [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-16 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Classification Trees: Gini, Entropy and Information Gain](https://www.deep-ml.com/math-problems/113) | medium | 2026-12-15 | [solution](math/0113-classification-trees-gini-entropy-and-information-gain) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-10 | [solution](math/0011-determinants-and-trace) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-15 | [solution](math/0024-information-theory-entropy) |
