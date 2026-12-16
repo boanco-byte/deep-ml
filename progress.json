@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:56:46.533Z",
+  "generated_at": "2026-12-16T04:57:42.754Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1195,6 +1195,19 @@
       "path": "math/0003-neural-network-derivatives",
       "first_solved_at": "2026-12-16T04:56:40.526Z",
       "last_pushed_at": "2026-12-16T04:56:40.526Z"
+    },
+    "problem:264": {
+      "kind": "problem",
+      "id": "264",
+      "title": "Implement the Tanh Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/264",
+      "path": "problems/0264-implement-the-tanh-activation-function",
+      "first_solved_at": "2026-12-16T04:57:39.331Z",
+      "last_pushed_at": "2026-12-16T04:57:39.331Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
