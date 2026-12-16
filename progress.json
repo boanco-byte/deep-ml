@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:52:50.416Z",
+  "generated_at": "2026-12-16T04:00:27.108Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1145,6 +1145,19 @@
       "last_pushed_at": "2026-12-16T03:52:49.005Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:whos-to-blame": {
+      "kind": "intuition",
+      "id": "whos-to-blame",
+      "title": "Who’s to blame",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/whos-to-blame",
+      "path": "intuition/whos-to-blame-who-s-to-blame",
+      "first_solved_at": "2026-12-16T04:00:25.661Z",
+      "last_pushed_at": "2026-12-16T04:00:25.661Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
