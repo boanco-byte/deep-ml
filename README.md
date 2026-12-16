@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**99** solved · 50 problems · 0 labs · 21 math · 28 intuition
+**100** solved · 50 problems · 0 labs · 21 math · 29 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -106,6 +106,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-14 | [solution](intuition/how-surprising-how-surprising) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-10 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-14 | [solution](intuition/fair-price-is-the-bet-worth-it) |
+| [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-16 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
 | [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-09 | [solution](intuition/leave-room-leave-room) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-09 | [solution](intuition/match-score-match-score) |
 | [One step size per direction](https://www.deep-ml.com/intuition/one-step-size-per-direction) | easy | 2026-12-12 | [solution](intuition/one-step-size-per-direction-one-step-size-per-direction) |
