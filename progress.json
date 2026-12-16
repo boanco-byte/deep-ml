@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:06:08.251Z",
+  "generated_at": "2026-12-16T05:17:47.176Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1219,6 +1219,19 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-16T05:06:06.429Z",
       "last_pushed_at": "2026-12-16T05:06:06.429Z"
+    },
+    "intuition:how-spread-out": {
+      "kind": "intuition",
+      "id": "how-spread-out",
+      "title": "How spread out?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/how-spread-out",
+      "path": "intuition/how-spread-out-how-spread-out",
+      "first_solved_at": "2026-12-16T05:17:45.648Z",
+      "last_pushed_at": "2026-12-16T05:17:45.648Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
