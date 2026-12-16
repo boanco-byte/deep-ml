@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:17:47.176Z",
+  "generated_at": "2026-12-16T08:17:17.842Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1232,6 +1232,19 @@
       "last_pushed_at": "2026-12-16T05:17:45.648Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:999": {
+      "kind": "problem",
+      "id": "999",
+      "title": "Backward Pass of Tanh Using Cached Output",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/999",
+      "path": "problems/0999-backward-pass-of-tanh-using-cached-output",
+      "first_solved_at": "2026-12-16T08:17:16.150Z",
+      "last_pushed_at": "2026-12-16T08:17:16.150Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
