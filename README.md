@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**92** solved · 48 problems · 0 labs · 19 math · 25 intuition
+**93** solved · 48 problems · 0 labs · 19 math · 26 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -107,6 +107,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-14 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-10 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-13 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
+| [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-16 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-13 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-09 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-10 | [solution](intuition/line-of-best-fit-through-the-cloud) |
