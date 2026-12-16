@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**94** solved · 48 problems · 0 labs · 19 math · 27 intuition
+**95** solved · 48 problems · 0 labs · 20 math · 27 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -81,6 +81,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Margins and Soft-Margin SVMs](https://www.deep-ml.com/math-problems/42) | medium | 2026-12-09 | [solution](math/0042-margins-and-soft-margin-svms) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-10 | [solution](math/0010-matrix-multiplication) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-10 | [solution](math/0002-multivariate-calculus) |
+| [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-12-16 | [solution](math/0003-neural-network-derivatives) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-12-09 | [solution](math/0014-orthogonality-and-projections) |
 | [Regression Trees and Recursive Binary Splitting](https://www.deep-ml.com/math-problems/112) | medium | 2026-12-15 | [solution](math/0112-regression-trees-and-recursive-binary-splitting) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-09 | [solution](math/0008-vector-norms-and-linear-independence) |
