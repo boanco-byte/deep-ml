@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:19:48.893Z",
+  "generated_at": "2026-12-17T07:40:13.086Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1319,6 +1319,19 @@
       "path": "math/0117-recurrent-networks-weight-sharing-and-vanishing-gradients",
       "first_solved_at": "2026-12-17T07:19:47.768Z",
       "last_pushed_at": "2026-12-17T07:19:47.768Z"
+    },
+    "problem:54": {
+      "kind": "problem",
+      "id": "54",
+      "title": "Implementing a Simple RNN",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/54",
+      "path": "problems/0054-implementing-a-simple-rnn",
+      "first_solved_at": "2026-12-17T07:40:11.082Z",
+      "last_pushed_at": "2026-12-17T07:40:11.082Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
