@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:20:17.967Z",
+  "generated_at": "2026-12-17T12:22:06.402Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1368,7 +1368,7 @@
       "url": "https://www.deep-ml.com/problems/62",
       "path": "problems/0062-implement-a-simple-rnn-with-backpropagation-through-time-bptt",
       "first_solved_at": "2026-12-17T11:20:16.947Z",
-      "last_pushed_at": "2026-12-17T11:20:16.947Z",
+      "last_pushed_at": "2026-12-17T12:22:05.250Z",
       "language": "python",
       "lines": 71
     }
