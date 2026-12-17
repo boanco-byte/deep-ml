@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**104** solved · 53 problems · 0 labs · 22 math · 29 intuition
+**105** solved · 53 problems · 0 labs · 23 math · 29 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -92,6 +92,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-12-09 | [solution](math/0014-orthogonality-and-projections) |
 | [Regression Trees and Recursive Binary Splitting](https://www.deep-ml.com/math-problems/112) | medium | 2026-12-15 | [solution](math/0112-regression-trees-and-recursive-binary-splitting) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-09 | [solution](math/0008-vector-norms-and-linear-independence) |
+| [Recurrent Networks, Weight Sharing and Vanishing Gradients](https://www.deep-ml.com/math-problems/117) | hard | 2026-12-17 | [solution](math/0117-recurrent-networks-weight-sharing-and-vanishing-gradients) |
 
 ## Intuition
 
