@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**101** solved · 51 problems · 0 labs · 21 math · 29 intuition
+**102** solved · 52 problems · 0 labs · 21 math · 29 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Adagrad Optimizer](https://www.deep-ml.com/problems/145) | easy | 2026-12-13 | [solution](problems/0145-adagrad-optimizer) |
+| [Add a Bias Vector to a Batch via Broadcasting](https://www.deep-ml.com/problems/882) | easy | 2026-12-17 | [solution](problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting) |
 | [Backward Pass of Tanh Using Cached Output](https://www.deep-ml.com/problems/999) | easy | 2026-12-16 | [solution](problems/0999-backward-pass-of-tanh-using-cached-output) |
 | [Batch Iterator for Dataset](https://www.deep-ml.com/problems/30) | easy | 2026-12-08 | [solution](problems/0030-batch-iterator-for-dataset) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-12-03 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
