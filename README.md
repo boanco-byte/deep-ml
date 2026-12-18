@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**114** solved · 58 problems · 0 labs · 23 math · 33 intuition
+**115** solved · 58 problems · 0 labs · 23 math · 34 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -129,6 +129,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-16 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-18 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-13 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
+| [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-18 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-09 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-10 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-14 | [solution](intuition/too-small-to-store-too-small-to-store) |
