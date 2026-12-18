@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**109** solved · 57 problems · 0 labs · 23 math · 29 intuition
+**110** solved · 57 problems · 0 labs · 23 math · 30 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -129,6 +129,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-10 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-14 | [solution](intuition/too-small-to-store-too-small-to-store) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-12 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-18 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-16 | [solution](intuition/whos-to-blame-who-s-to-blame) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-16 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
