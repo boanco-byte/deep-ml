@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**111** solved · 57 problems · 0 labs · 23 math · 31 intuition
+**112** solved · 57 problems · 0 labs · 23 math · 32 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -122,6 +122,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-15 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-14 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-10 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
+| [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-18 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-13 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-16 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-18 | [solution](intuition/switch-or-stay-switch-or-stay) |
