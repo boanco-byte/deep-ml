@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**116** solved · 58 problems · 0 labs · 23 math · 35 intuition
+**117** solved · 58 problems · 0 labs · 23 math · 36 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -135,6 +135,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-19 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-14 | [solution](intuition/too-small-to-store-too-small-to-store) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-12 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-19 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |
 | [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-18 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-16 | [solution](intuition/whos-to-blame-who-s-to-blame) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-16 | [solution](intuition/yes-or-no-yes-or-no-chances) |
