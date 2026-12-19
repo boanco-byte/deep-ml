@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**115** solved · 58 problems · 0 labs · 23 math · 34 intuition
+**116** solved · 58 problems · 0 labs · 23 math · 35 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -132,6 +132,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-18 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-09 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-10 | [solution](intuition/line-of-best-fit-through-the-cloud) |
+| [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-19 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-14 | [solution](intuition/too-small-to-store-too-small-to-store) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-12 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-18 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
