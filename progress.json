@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:57:14.812Z",
+  "generated_at": "2026-12-20T14:55:05.120Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1475,6 +1475,19 @@
       "last_pushed_at": "2026-12-19T11:57:13.292Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:46": {
+      "kind": "problem",
+      "id": "46",
+      "title": "Implement Precision Metric",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/46",
+      "path": "problems/0046-implement-precision-metric",
+      "first_solved_at": "2026-12-20T14:55:02.177Z",
+      "last_pushed_at": "2026-12-20T14:55:02.177Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
